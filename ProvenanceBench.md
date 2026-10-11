@@ -13,7 +13,9 @@ uv run pbench-eval --cohort core    # 31 pairs
 uv run pbench-eval --cohort all     # 40 pairs
 ```
 
-Each run writes an immutable pair of JSONL artifacts under `provenancebench/runs/`: a `.method.jsonl` (detector inputs and outputs only) and a `.review.jsonl` (curated labels, evidence, correctness, error classes, metrics). Runs record resolved case ids plus manifest, cohort, and method hashes.
+Each run writes an immutable pair of JSONL artifacts under `provenancebench/runs/`: a `.method.jsonl` (detector inputs and outputs only) and a `.review.jsonl` (curated labels, evidence, correctness, error classes, metrics). Runs record resolved case ids plus manifest, selection, and method hashes.
+
+The harness resolves bench data relative to a checkout of this repository; `pbench-eval` is not usable from an installed wheel.
 
 See `provenancebench/README.md` for the pair schema, detector contract, and cohort definitions.
 
