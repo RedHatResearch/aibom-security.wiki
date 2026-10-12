@@ -4,7 +4,7 @@ Longer-lived write-ups for the project: research summaries, design decisions, st
 
 ## Current pages
 
-Nothing yet — the first research write-up will appear here.
+- [Universal weight interpretation for static tensor analysis](Universal-weight-interpretation-for-static-tensor-analysis) — does a universal weight interpreter exist, how do two arbitrary checkpoints compare, and which model families populate the ecosystem (from [#56](https://github.com/RedHatResearch/aibom-security/issues/56)).
 
 ## How this wiki is used
 

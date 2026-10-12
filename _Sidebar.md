@@ -6,4 +6,4 @@
 - [README](https://github.com/RedHatResearch/aibom-security#readme)
 
 ### Wiki
-*(pages appear here as they're written)*
+- [Universal weight interpretation](Universal-weight-interpretation-for-static-tensor-analysis)
