@@ -6,4 +6,6 @@
 - [README](https://github.com/RedHatResearch/aibom-security#readme)
 
 ### Wiki
+- [SOTA catalog](SOTA-catalog)
 - [Universal weight interpretation](Universal-weight-interpretation-for-static-tensor-analysis)
+- [ProvenanceBench](ProvenanceBench)
